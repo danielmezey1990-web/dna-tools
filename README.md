@@ -23,29 +23,33 @@ echo "ATGCGATACGCTTGA" | python dna_analyzer.py
 
 ## Example output
 
+Verified run on the real human beta-globin mRNA (NCBI `NM_000518.5`, 628 bp):
+
 ```
 ============================================================
  DNA SEQUENCE ANALYSIS
 ============================================================
-Header:      HBB cds
-Length:      444 bp
+Header:      NM_000518.5 Homo sapiens hemoglobin subunit beta (HBB), mRNA
+Length:      628 bp
 
  Composition:
-  A:    112 (25.2%)    T:    100 (22.5%)
-  C:    120 (27.0%)    G:    112 (25.2%)
-  GC content:  52.3%
-  Purines (A+G): 224   Pyrimidines (C+T): 220
+  A:    139 ( 22.1%)   T:    167 ( 26.6%)
+  C:    157 ( 25.0%)   G:    165 ( 26.3%)
+  GC content:  51.3%
+  Purines (A+G): 304   Pyrimidines (C+T): 324
   Ambiguous (N): 0
 
  Potential attributes:
-  mRNA (5'->3'):  AUGGUGCAUCUGACUCCUGAGGAGAAGUCUGCCGUUACUGCCCUGUGG...  (444 nt)
-  Reverse comp.:  CTATCGGTGCAGGGCTCCTAGGCCAGGGCCACACTCACCTGGGACTCCT...  (444 bp)
-  Melting temp:   84.2 C (approx)
-  Mol. weight:    ~137,000 g/mol (ssDNA, approx)
-  Longest ORF:    frame +1, 147 aa, nt 1-444
+  mRNA (5'->3'):  ACAUUUGCUUCUGACACAACUGUGUUCACUAGCAACCUCAAACAGACACCAUGGUGCAUC...  (628 nt)
+  Reverse comp.:  TTGCAATGAAAATAAATGTTTTTTATTAGGCAGAATCCAGATGCTCAAGGCCCTTCATAA...
+  Melting temp:   84.9 C (approx)
+  Mol. weight:    ~193,997 g/mol (ssDNA, approx)
+  Longest ORF:    frame +3, 147 aa, nt 51-494
     Protein:      MVHLTPEEKSAVTALWGKVNVDEVGGEALGRLLVVYPWTQRFFESFGDLSTPDAVMGNPK...
 ============================================================
 ```
+
+The 147-aa ORF and translated protein match the known human beta-globin sequence.
 
 ## How it works
 
